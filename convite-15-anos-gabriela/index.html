@@ -1,0 +1,1301 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Convite - Meus 15 Anos | Gabriela</title>
+  <meta name="description" content="Convite para os 15 anos da Gabriela - 30 de janeiro de 2027, às 19h30." />
+  <meta property="og:title" content="Convite - Meus 15 Anos | Gabriela" />
+  <meta property="og:description" content="30 de janeiro de 2027 • 19h30. Confirme sua presença!" />
+
+  <!-- Tailwind CSS (pré-compilado, sem depender de CDN) -->
+  <link rel="stylesheet" href="assets/tailwind.css" />
+
+  <!-- Google Fonts para reproduzir fielmente a tipografia da referência -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Alex+Brush&family=Cinzel:wght@400;500;600;700&family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Great+Vibes&family=Montserrat:wght@400;500;600&display=swap"
+    rel="stylesheet"
+  />
+
+  <style>
+    :root {
+      --blue-primary: #2e73a8;
+      --blue-soft: #4e95ca;
+      --blue-light: #7dbbe8;
+      --gold-light: #f6e09a;
+      --gold-mid: #c89b3c;
+      --gold-dark: #8c6218;
+    }
+
+    * {
+      box-sizing: border-box;
+      -webkit-tap-highlight-color: transparent;
+    }
+
+    body {
+      margin: 0;
+      padding: 0;
+      min-height: 100vh;
+      font-family: 'Cormorant Garamond', Georgia, serif;
+      background: radial-gradient(circle at top right, #cbe6fa 0%, #9ccbef 55%, #7ab5e3 100%);
+      color: var(--blue-primary);
+      overflow-x: hidden;
+    }
+
+    /* Tipografias da referência */
+    .font-serif-royal {
+      font-family: 'Cinzel', Georgia, serif;
+    }
+
+    .font-serif-elegant {
+      font-family: 'Cormorant Garamond', Georgia, serif;
+    }
+
+    .font-script-gold {
+      font-family: 'Great Vibes', cursive;
+    }
+
+    .font-script-navy {
+      font-family: 'Alex Brush', cursive;
+    }
+
+    .font-ui {
+      font-family: 'Montserrat', sans-serif;
+    }
+
+    /* Efeito metálico dourado para texto */
+    .gold-foil-text {
+      background: linear-gradient(
+        135deg,
+        #8a5d14 0%,
+        #d4a644 22%,
+        #fbe8a6 42%,
+        #b88626 58%,
+        #f2d57e 78%,
+        #8c6014 100%
+      );
+      -webkit-background-clip: text;
+      background-clip: text;
+      color: transparent;
+      filter: drop-shadow(0 1px 1px rgba(105, 70, 12, 0.22));
+    }
+
+    /* Cartão principal do convite */
+    .invitation-card {
+      position: relative;
+      background-color: #f6fbff;
+      box-shadow:
+        0 25px 60px rgba(46, 115, 168, 0.25),
+        0 0 0 1px rgba(212, 166, 68, 0.35);
+      overflow: hidden;
+    }
+    /* Camada de textura de papel aquarela sutil com degradê em azul-claro */
+    .watercolor-paper {
+      background: #eef6fd url('assets/fundo-aquarela.jpg') center / 100% 100% no-repeat;
+    }
+
+
+    /* Moldura dourada externa */
+    .gold-frame-line {
+      border: 1.8px solid transparent;
+      border-image: linear-gradient(135deg, #9d6f1d, #f5df96, #b88728, #ebd07a, #8d6115) 1;
+    }
+
+    /* Botões interativos estilo luxo */
+    .invite-action-btn {
+      transition: transform 0.25s cubic-bezier(0.22, 1, 0.36, 1), box-shadow 0.25s ease;
+    }
+
+    .invite-action-btn:hover {
+      transform: translateY(-3px);
+    }
+
+    .invite-action-btn:active {
+      transform: scale(0.96);
+    }
+
+    .gold-circle-btn {
+      background: linear-gradient(145deg, #6fb5e6 0%, #468ec5 100%);
+      border: 2px solid #d4a644;
+      box-shadow:
+        0 6px 16px rgba(70, 142, 197, 0.3),
+        inset 0 1px 3px rgba(255, 252, 235, 0.55);
+      position: relative;
+      overflow: hidden;
+    }
+
+    .gold-circle-btn::after {
+      content: '';
+      position: absolute;
+      top: -50%;
+      left: -75%;
+      width: 50%;
+      height: 200%;
+      background: linear-gradient(
+        to right,
+        rgba(255, 255, 255, 0) 0%,
+        rgba(251, 232, 166, 0.35) 50%,
+        rgba(255, 255, 255, 0) 100%
+      );
+      transform: rotate(25deg);
+      transition: left 0.6s ease;
+    }
+
+    .invite-action-btn:hover .gold-circle-btn::after {
+      left: 130%;
+    }
+
+    /* Animação suave de entrada */
+    @keyframes fadeUpIn {
+      from {
+        opacity: 0;
+        transform: translateY(16px);
+      }
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+
+    .animate-fade-up {
+      animation: fadeUpIn 0.8s ease-out both;
+    }
+
+    /* Animação de brilho sutil no pó de ouro */
+    @keyframes twinkle {
+      0%, 100% {
+        opacity: 0.45;
+      }
+      50% {
+        opacity: 1;
+      }
+    }
+
+    .glitter-twinkle {
+      animation: twinkle 3.6s ease-in-out infinite;
+    }
+
+    /* Modais */
+    .modal-backdrop {
+      background: rgba(34, 86, 128, 0.55);
+      backdrop-filter: blur(5px);
+      -webkit-backdrop-filter: blur(5px);
+    }
+
+    @keyframes modalPop {
+      from {
+        opacity: 0;
+        transform: scale(0.94) translateY(10px);
+      }
+      to {
+        opacity: 1;
+        transform: scale(1) translateY(0);
+      }
+    }
+
+    .modal-card {
+      animation: modalPop 0.35s cubic-bezier(0.22, 1, 0.36, 1) both;
+    }
+  </style>
+</head>
+<body>
+  <main class="min-h-screen w-full flex items-center justify-center px-3 py-6 sm:py-10">
+  <div class="invitation-card watercolor-paper animate-fade-up w-full max-w-md sm:max-w-lg mx-auto rounded-sm">
+
+    <!-- Gradientes dourados reutilizados pelos ornamentos -->
+    <svg class="absolute w-0 h-0" aria-hidden="true" focusable="false">
+      <defs>
+        <linearGradient id="gold-metallic" x1="0%" y1="0%" x2="100%" y2="100%">
+          <stop offset="0%" stop-color="#8b5e14" />
+          <stop offset="25%" stop-color="#d7a944" />
+          <stop offset="50%" stop-color="#fce9a8" />
+          <stop offset="75%" stop-color="#b98726" />
+          <stop offset="100%" stop-color="#885b13" />
+        </linearGradient>
+        <linearGradient id="blue-gem" x1="0%" y1="0%" x2="100%" y2="100%">
+          <stop offset="0%" stop-color="#e4f7ff" />
+          <stop offset="45%" stop-color="#7ec8e3" />
+          <stop offset="100%" stop-color="#2a74a8" />
+        </linearGradient>
+      </defs>
+    </svg>
+
+    <!-- ========================================================= -->
+    <!-- MOLDURA ORNAMENTAL DOURADA COM CANTONEIRAS BARROCAS       -->
+    <!-- ========================================================= -->
+    <div class="relative z-10 p-3 sm:p-4">
+      <div class="relative gold-frame-line px-4 pt-6 pb-8 sm:px-8 sm:pt-8 sm:pb-10">
+
+        <!-- Cantoneira Superior Esquerda -->
+        <svg class="absolute -top-2.5 -left-2.5 w-16 h-16 sm:w-20 sm:h-20 pointer-events-none" viewBox="0 0 100 100" aria-hidden="true">
+          <g fill="none" stroke="url(#gold-metallic)" stroke-width="2.4" stroke-linecap="round">
+            <path d="M12,88 C12,52 12,26 16,18 C20,10 38,10 88,12" />
+            <path d="M16,52 C6,42 8,24 20,18 C32,12 46,16 52,26" />
+            <path d="M22,22 C36,24 44,32 48,44" />
+            <path d="M22,22 C24,36 32,44 44,48" />
+            <path d="M54,14 C64,6 76,10 74,20 C72,26 65,26 63,21" />
+            <path d="M14,54 C6,64 10,76 20,74 C26,72 26,65 21,63" />
+          </g>
+          <g fill="url(#gold-metallic)">
+            <path d="M22,22 C28,16 36,18 39,24 C33,26 26,28 22,22 Z" />
+            <path d="M22,22 C16,28 18,36 24,39 C26,33 28,26 22,22 Z" />
+            <circle cx="38" cy="38" r="2.6" />
+          </g>
+        </svg>
+
+        <!-- Cantoneira Superior Direita -->
+        <svg class="absolute -top-2.5 -right-2.5 w-16 h-16 sm:w-20 sm:h-20 pointer-events-none scale-x-[-1]" viewBox="0 0 100 100" aria-hidden="true">
+          <g fill="none" stroke="url(#gold-metallic)" stroke-width="2.4" stroke-linecap="round">
+            <path d="M12,88 C12,52 12,26 16,18 C20,10 38,10 88,12" />
+            <path d="M16,52 C6,42 8,24 20,18 C32,12 46,16 52,26" />
+            <path d="M22,22 C36,24 44,32 48,44" />
+            <path d="M22,22 C24,36 32,44 44,48" />
+            <path d="M54,14 C64,6 76,10 74,20 C72,26 65,26 63,21" />
+            <path d="M14,54 C6,64 10,76 20,74 C26,72 26,65 21,63" />
+          </g>
+          <g fill="url(#gold-metallic)">
+            <path d="M22,22 C28,16 36,18 39,24 C33,26 26,28 22,22 Z" />
+            <path d="M22,22 C16,28 18,36 24,39 C26,33 28,26 22,22 Z" />
+            <circle cx="38" cy="38" r="2.6" />
+          </g>
+        </svg>
+
+        <!-- Cantoneira Inferior Esquerda -->
+        <svg class="absolute -bottom-2.5 -left-2.5 w-16 h-16 sm:w-20 sm:h-20 pointer-events-none scale-y-[-1]" viewBox="0 0 100 100" aria-hidden="true">
+          <g fill="none" stroke="url(#gold-metallic)" stroke-width="2.4" stroke-linecap="round">
+            <path d="M12,88 C12,52 12,26 16,18 C20,10 38,10 88,12" />
+            <path d="M16,52 C6,42 8,24 20,18 C32,12 46,16 52,26" />
+            <path d="M22,22 C36,24 44,32 48,44" />
+            <path d="M22,22 C24,36 32,44 44,48" />
+            <path d="M54,14 C64,6 76,10 74,20 C72,26 65,26 63,21" />
+            <path d="M14,54 C6,64 10,76 20,74 C26,72 26,65 21,63" />
+          </g>
+          <g fill="url(#gold-metallic)">
+            <path d="M22,22 C28,16 36,18 39,24 C33,26 26,28 22,22 Z" />
+            <path d="M22,22 C16,28 18,36 24,39 C26,33 28,26 22,22 Z" />
+            <circle cx="38" cy="38" r="2.6" />
+          </g>
+        </svg>
+
+        <!-- Cantoneira Inferior Direita -->
+        <svg class="absolute -bottom-2.5 -right-2.5 w-16 h-16 sm:w-20 sm:h-20 pointer-events-none scale-x-[-1] scale-y-[-1]" viewBox="0 0 100 100" aria-hidden="true">
+          <g fill="none" stroke="url(#gold-metallic)" stroke-width="2.4" stroke-linecap="round">
+            <path d="M12,88 C12,52 12,26 16,18 C20,10 38,10 88,12" />
+            <path d="M16,52 C6,42 8,24 20,18 C32,12 46,16 52,26" />
+            <path d="M22,22 C36,24 44,32 48,44" />
+            <path d="M22,22 C24,36 32,44 44,48" />
+            <path d="M54,14 C64,6 76,10 74,20 C72,26 65,26 63,21" />
+            <path d="M14,54 C6,64 10,76 20,74 C26,72 26,65 21,63" />
+          </g>
+          <g fill="url(#gold-metallic)">
+            <path d="M22,22 C28,16 36,18 39,24 C33,26 26,28 22,22 Z" />
+            <path d="M22,22 C16,28 18,36 24,39 C26,33 28,26 22,22 Z" />
+            <circle cx="38" cy="38" r="2.6" />
+          </g>
+        </svg>
+
+        <!-- ======================================================= -->
+        <!-- CONTEÚDO CENTRAL DO CONVITE                             -->
+        <!-- ======================================================= -->
+        <div class="flex flex-col items-center text-center">
+
+          <!-- COROA DOURADA REAL + ARABESCOS + DIAMANTE AZUL -->
+          <div class="mb-2">
+            <svg class="w-44 sm:w-52 h-auto mx-auto drop-shadow-sm" viewBox="0 0 260 118" aria-label="Coroa dourada">
+              <!-- Base curva da tiara -->
+              <path
+                d="M66,76 Q130,58 194,76"
+                fill="none"
+                stroke="url(#gold-metallic)"
+                stroke-width="5"
+                stroke-linecap="round"
+              />
+              <path
+                d="M71,81 Q130,65 189,81"
+                fill="none"
+                stroke="url(#gold-metallic)"
+                stroke-width="2"
+                stroke-linecap="round"
+              />
+
+              <!-- Filigranas e arcos da coroa -->
+              <g fill="none" stroke="url(#gold-metallic)" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+                <!-- Flor-de-lis central -->
+                <path d="M130,12 C122,26 122,42 130,58 C138,42 138,26 130,12 Z" fill="url(#gold-metallic)" fill-opacity="0.2" />
+                <path d="M130,58 C118,46 106,36 108,26 C110,20 118,22 120,30" />
+                <path d="M130,58 C142,46 154,36 152,26 C150,20 142,22 140,30" />
+
+                <!-- Arcos intermediários -->
+                <path d="M104,64 C96,46 86,32 95,24 C103,18 112,29 109,40 C107,48 98,51 94,44" />
+                <path d="M156,64 C164,46 174,32 165,24 C157,18 148,29 151,40 C153,48 162,51 166,44" />
+
+                <!-- Pontas laterais externas -->
+                <path d="M84,68 C74,56 64,44 72,36 C78,30 87,38 84,48" />
+                <path d="M176,68 C186,56 196,44 188,36 C182,30 173,38 176,48" />
+
+                <!-- Detalhes internos -->
+                <path d="M74,72 C68,62 62,54 67,48" />
+                <path d="M186,72 C192,62 198,54 193,48" />
+              </g>
+
+              <!-- Pérolas douradas no topo da coroa -->
+              <g fill="url(#gold-metallic)">
+                <circle cx="130" cy="9" r="3.6" />
+                <circle cx="110" cy="20" r="2.6" />
+                <circle cx="150" cy="20" r="2.6" />
+                <circle cx="94" cy="22" r="2.4" />
+                <circle cx="166" cy="22" r="2.4" />
+                <circle cx="72" cy="34" r="2.4" />
+                <circle cx="188" cy="34" r="2.4" />
+                <circle cx="65" cy="48" r="2" />
+                <circle cx="195" cy="48" r="2" />
+              </g>
+
+              <!-- Arabescos simétricos abaixo da coroa -->
+              <path
+                d="M114,96 C95,90 82,108 62,102 C46,98 42,84 52,78 C58,74 64,80 60,86"
+                fill="none"
+                stroke="url(#gold-metallic)"
+                stroke-width="2"
+                stroke-linecap="round"
+              />
+              <path
+                d="M146,96 C165,90 178,108 198,102 C214,98 218,84 208,78 C202,74 196,80 200,86"
+                fill="none"
+                stroke="url(#gold-metallic)"
+                stroke-width="2"
+                stroke-linecap="round"
+              />
+              <path
+                d="M122,94 C108,82 94,82 84,90"
+                fill="none"
+                stroke="url(#gold-metallic)"
+                stroke-width="1.5"
+                stroke-linecap="round"
+              />
+              <path
+                d="M138,94 C152,82 166,82 176,90"
+                fill="none"
+                stroke="url(#gold-metallic)"
+                stroke-width="1.5"
+                stroke-linecap="round"
+              />
+
+              <!-- Diamante azul claro central -->
+              <polygon
+                points="130,86 138,97 130,108 122,97"
+                fill="url(#blue-gem)"
+                stroke="url(#gold-metallic)"
+                stroke-width="2"
+              />
+              <polygon points="130,90 134,97 130,103 126,97" fill="#ffffff" fill-opacity="0.45" />
+            </svg>
+          </div>
+
+          <!-- TÍTULO: CONVITE -->
+          <div class="relative mt-2 mb-1 flex items-center justify-center">
+            <h1 class="font-script-gold gold-foil-text text-[4.6rem] sm:text-[5.5rem] leading-[1.08] px-3 select-none font-normal">
+              Convite
+            </h1>
+            <!-- Coração dourado no final do traço -->
+            <svg class="w-10 h-10 sm:w-12 sm:h-12 -ml-5 -mt-4 pointer-events-none" viewBox="0 0 60 60" aria-hidden="true">
+              <path
+                d="M10,36 C22,30 34,20 38,14 C42,8 50,12 46,20 C43,26 32,32 24,35 C34,34 48,34 54,42"
+                fill="none"
+                stroke="url(#gold-metallic)"
+                stroke-width="2.1"
+                stroke-linecap="round"
+              />
+              <path
+                d="M36,22 C33,15 24,14 23,21 C22,27 31,32 36,36 C41,32 49,27 48,21 C47,14 39,15 36,22 Z"
+                fill="none"
+                stroke="url(#gold-metallic)"
+                stroke-width="2.1"
+                stroke-linejoin="round"
+              />
+            </svg>
+          </div>
+
+          <!-- Divisor Flor-de-lis azul-claro -->
+          <svg class="w-44 h-6 mb-2" viewBox="0 0 200 28" aria-hidden="true">
+            <g fill="none" stroke="#468ec5" stroke-width="1.5" stroke-linecap="round">
+              <line x1="16" y1="14" x2="78" y2="14" />
+              <line x1="122" y1="14" x2="184" y2="14" />
+              <polyline points="24,10 16,14 24,18" />
+              <polyline points="176,10 184,14 176,18" />
+              <!-- Flor central -->
+              <path d="M100,4 C96,10 96,16 100,22 C104,16 104,10 100,4 Z" />
+              <path d="M100,18 C93,18 89,14 91,10 C94,8 98,11 100,16" />
+              <path d="M100,18 C107,18 111,14 109,10 C106,8 102,11 100,16" />
+            </g>
+            <circle cx="84" cy="14" r="1.8" fill="#468ec5" />
+            <circle cx="116" cy="14" r="1.8" fill="#468ec5" />
+          </svg>
+
+          <!-- MEUS 15 ANOS -->
+          <p class="font-serif-royal text-lg sm:text-xl font-medium tracking-[0.26em] text-[#2e73a8] pl-[0.26em] mb-0">
+            MEUS
+          </p>
+
+          <div class="relative flex items-center justify-center gap-3 sm:gap-5 -mt-2">
+            <!-- Ramo de Louros Esquerdo -->
+            <svg class="w-10 sm:w-12 h-24 sm:h-28" viewBox="0 0 50 120" aria-hidden="true">
+              <path d="M38,112 C18,86 14,48 30,10" fill="none" stroke="url(#gold-metallic)" stroke-width="1.7" stroke-linecap="round" />
+              <g fill="url(#gold-metallic)">
+                <ellipse cx="26" cy="18" rx="3" ry="7" transform="rotate(-25 26 18)" />
+                <ellipse cx="34" cy="24" rx="2.8" ry="6.5" transform="rotate(28 34 24)" />
+                <ellipse cx="19" cy="34" rx="3.1" ry="7.2" transform="rotate(-35 19 34)" />
+                <ellipse cx="29" cy="40" rx="2.9" ry="6.8" transform="rotate(24 29 40)" />
+                <ellipse cx="16" cy="54" rx="3.2" ry="7.5" transform="rotate(-40 16 54)" />
+                <ellipse cx="27" cy="60" rx="3" ry="7" transform="rotate(20 27 60)" />
+                <ellipse cx="18" cy="74" rx="3.1" ry="7.2" transform="rotate(-42 18 74)" />
+                <ellipse cx="29" cy="80" rx="2.9" ry="6.8" transform="rotate(18 29 80)" />
+                <ellipse cx="24" cy="94" rx="3" ry="6.8" transform="rotate(-38 24 94)" />
+                <ellipse cx="34" cy="98" rx="2.7" ry="6.2" transform="rotate(15 34 98)" />
+              </g>
+            </svg>
+
+            <!-- Número 15 + Mini Coroa inclinada no 5 -->
+            <div class="relative inline-block">
+              <span class="font-serif-elegant font-bold text-[5.8rem] sm:text-[7rem] leading-[0.88] text-[#2e73a8] tracking-tight select-none">
+                15
+              </span>
+              <!-- Mini coroa inclinada no topo direito do 5 -->
+              <svg
+                class="w-10 h-10 sm:w-12 sm:h-12 absolute -top-4 -right-5 sm:-top-5 sm:-right-6 rotate-[24deg] drop-shadow-sm"
+                viewBox="0 0 64 48"
+                aria-hidden="true"
+              >
+                <path
+                  d="M10,38 L6,14 L20,25 L32,8 L44,25 L58,14 L54,38 Z"
+                  fill="url(#gold-metallic)"
+                  stroke="#8b5e14"
+                  stroke-width="1.2"
+                  stroke-linejoin="round"
+                />
+                <rect x="10" y="38" width="44" height="5" rx="2" fill="url(#gold-metallic)" stroke="#8b5e14" stroke-width="1" />
+                <circle cx="6" cy="12" r="2.6" fill="#fbe8a6" stroke="#8b5e14" stroke-width="0.9" />
+                <circle cx="32" cy="6" r="3" fill="#fbe8a6" stroke="#8b5e14" stroke-width="0.9" />
+                <circle cx="58" cy="12" r="2.6" fill="#fbe8a6" stroke="#8b5e14" stroke-width="0.9" />
+              </svg>
+            </div>
+
+            <!-- Ramo de Louros Direito (espelhado) -->
+            <svg class="w-10 sm:w-12 h-24 sm:h-28 scale-x-[-1]" viewBox="0 0 50 120" aria-hidden="true">
+              <path d="M38,112 C18,86 14,48 30,10" fill="none" stroke="url(#gold-metallic)" stroke-width="1.7" stroke-linecap="round" />
+              <g fill="url(#gold-metallic)">
+                <ellipse cx="26" cy="18" rx="3" ry="7" transform="rotate(-25 26 18)" />
+                <ellipse cx="34" cy="24" rx="2.8" ry="6.5" transform="rotate(28 34 24)" />
+                <ellipse cx="19" cy="34" rx="3.1" ry="7.2" transform="rotate(-35 19 34)" />
+                <ellipse cx="29" cy="40" rx="2.9" ry="6.8" transform="rotate(24 29 40)" />
+                <ellipse cx="16" cy="54" rx="3.2" ry="7.5" transform="rotate(-40 16 54)" />
+                <ellipse cx="27" cy="60" rx="3" ry="7" transform="rotate(20 27 60)" />
+                <ellipse cx="18" cy="74" rx="3.1" ry="7.2" transform="rotate(-42 18 74)" />
+                <ellipse cx="29" cy="80" rx="2.9" ry="6.8" transform="rotate(18 29 80)" />
+                <ellipse cx="24" cy="94" rx="3" ry="6.8" transform="rotate(-38 24 94)" />
+                <ellipse cx="34" cy="98" rx="2.7" ry="6.2" transform="rotate(15 34 98)" />
+              </g>
+            </svg>
+          </div>
+
+          <!-- "anos" e "Gabriela" -->
+          <p class="font-script-navy text-[2.5rem] sm:text-[2.9rem] text-[#2e73a8] leading-[0.8] -mt-2">
+            anos
+          </p>
+          <h2 class="font-script-navy text-[3.8rem] sm:text-[4.6rem] text-[#2e73a8] leading-[1.02] -mt-1">
+            Gabriela
+          </h2>
+
+          <!-- Ornamento coração dourado -->
+          <svg class="w-40 h-6 my-1" viewBox="0 0 180 28" aria-hidden="true">
+            <g fill="none" stroke="url(#gold-metallic)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M12,14 L74,14" />
+              <path d="M106,14 L168,14" />
+              <path d="M68,14 C64,8 56,9 58,15 C60,19 66,18 68,14" />
+              <path d="M112,14 C116,8 124,9 122,15 C120,19 114,18 112,14" />
+              <path d="M90,10 C87,5 79,6 79,12 C79,17 86,21 90,24 C94,21 101,17 101,12 C101,6 93,5 90,10 Z" />
+            </g>
+          </svg>
+
+          <!-- Frase poética -->
+          <p class="font-serif-royal text-[0.75rem] sm:text-[0.84rem] font-semibold tracking-[0.09em] text-[#2e73a8] leading-relaxed max-w-xs sm:max-w-sm mt-1">
+            UMA NOITE PARA CELEBRAR SONHOS,<br />
+            AMIZADES E MOMENTOS INESQUECÍVEIS!
+          </p>
+
+          <!-- ===================================================== -->
+          <!-- BLOCO DE DATA E HORÁRIO (EXATO COMO NA REFERÊNCIA)    -->
+          <!-- ===================================================== -->
+          <div class="w-full max-w-sm grid grid-cols-[1fr_auto_1fr] items-center gap-2 sm:gap-4 mt-5 mb-2">
+            <!-- Coluna Data -->
+            <div class="flex flex-col items-center">
+              <!-- Ícone Calendário Dourado com Coração -->
+              <svg class="w-9 h-9 mb-1.5" viewBox="0 0 44 44" aria-hidden="true">
+                <g fill="none" stroke="url(#gold-metallic)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <rect x="6" y="10" width="32" height="28" rx="4" />
+                  <line x1="6" y1="18" x2="38" y2="18" />
+                  <line x1="14" y1="6" x2="14" y2="13" />
+                  <line x1="30" y1="6" x2="30" y2="13" />
+                  <path d="M22,25 C20.5,22.5 16.5,23 16.5,26.2 C16.5,29 20,31.5 22,33 C24,31.5 27.5,29 27.5,26.2 C27.5,23 23.5,22.5 22,25 Z" />
+                </g>
+              </svg>
+              <span class="font-serif-royal text-[0.72rem] font-semibold tracking-[0.16em] text-[#2e73a8]">
+                DATA
+              </span>
+              <span class="font-serif-royal text-sm sm:text-base font-bold text-[#2e73a8] leading-snug mt-0.5">
+                30 DE JANEIRO
+              </span>
+              <span class="font-serif-royal text-xs sm:text-sm font-semibold text-[#2e73a8]">
+                DE 2027
+              </span>
+              <!-- Linha com pequeno coração -->
+              <div class="flex items-center gap-1.5 mt-1.5 opacity-90">
+                <span class="w-6 h-[1px] bg-[#c89b3c]"></span>
+                <span class="text-[#c89b3c] text-[10px]">♡</span>
+                <span class="w-6 h-[1px] bg-[#c89b3c]"></span>
+              </div>
+            </div>
+
+            <!-- Divisor Vertical Dourado com Diamante Azul -->
+            <div class="flex flex-col items-center justify-center h-28">
+              <div class="w-[1.5px] flex-1 bg-gradient-to-b from-transparent via-[#c89b3c] to-[#c89b3c]"></div>
+              <svg class="w-5 h-7 my-1" viewBox="0 0 20 28" aria-hidden="true">
+                <polygon points="10,4 16,14 10,24 4,14" fill="url(#blue-gem)" stroke="url(#gold-metallic)" stroke-width="1.6" />
+              </svg>
+              <div class="w-[1.5px] flex-1 bg-gradient-to-t from-transparent via-[#c89b3c] to-[#c89b3c]"></div>
+            </div>
+
+            <!-- Coluna Horário -->
+            <div class="flex flex-col items-center">
+              <!-- Ícone Relógio Dourado -->
+              <svg class="w-9 h-9 mb-1.5" viewBox="0 0 44 44" aria-hidden="true">
+                <g fill="none" stroke="url(#gold-metallic)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <circle cx="22" cy="22" r="16" />
+                  <polyline points="22,12 22,22 29,26" />
+                  <line x1="22" y1="8" x2="22" y2="10" />
+                  <line x1="22" y1="34" x2="22" y2="36" />
+                  <line x1="8" y1="22" x2="10" y2="22" />
+                  <line x1="34" y1="22" x2="36" y2="22" />
+                </g>
+              </svg>
+              <span class="font-serif-royal text-[0.72rem] font-semibold tracking-[0.16em] text-[#2e73a8]">
+                HORÁRIO
+              </span>
+              <span class="font-serif-royal text-lg sm:text-xl font-bold text-[#2e73a8] mt-1 tracking-wider">
+                19H30
+              </span>
+              <span class="text-xs opacity-0 select-none" aria-hidden="true">.</span>
+              <!-- Linha com pequeno coração -->
+              <div class="flex items-center gap-1.5 mt-1.5 opacity-90">
+                <span class="w-6 h-[1px] bg-[#c89b3c]"></span>
+                <span class="text-[#c89b3c] text-[10px]">♡</span>
+                <span class="w-6 h-[1px] bg-[#c89b3c]"></span>
+              </div>
+            </div>
+          </div>
+
+          <!-- ===================================================== -->
+          <!-- CRONÔMETRO / CONTAGEM REGRESSIVA                      -->
+          <!-- ===================================================== -->
+          <section class="w-full max-w-sm mt-4 mb-2 px-1" aria-label="Contagem regressiva para a festa">
+            <p class="font-serif-royal text-[0.7rem] sm:text-xs font-semibold tracking-[0.2em] text-[#2e73a8] uppercase mb-2.5">
+              Contagem Regressiva
+            </p>
+            <div
+              id="countdown-grid"
+              class="grid grid-cols-4 gap-2 sm:gap-2.5"
+            >
+              <div class="bg-white/80 backdrop-blur-xs border border-[#d4a644]/60 rounded-xl py-2.5 px-1 shadow-sm">
+                <span id="cd-days" class="block font-serif-royal text-xl sm:text-2xl font-bold text-[#2e73a8] leading-none">
+                  00
+                </span>
+                <span class="block font-ui text-[0.6rem] sm:text-[0.65rem] uppercase tracking-wider text-[#4e95ca] mt-1">
+                  Dias
+                </span>
+              </div>
+              <div class="bg-white/80 backdrop-blur-xs border border-[#d4a644]/60 rounded-xl py-2.5 px-1 shadow-sm">
+                <span id="cd-hours" class="block font-serif-royal text-xl sm:text-2xl font-bold text-[#2e73a8] leading-none">
+                  00
+                </span>
+                <span class="block font-ui text-[0.6rem] sm:text-[0.65rem] uppercase tracking-wider text-[#4e95ca] mt-1">
+                  Horas
+                </span>
+              </div>
+              <div class="bg-white/80 backdrop-blur-xs border border-[#d4a644]/60 rounded-xl py-2.5 px-1 shadow-sm">
+                <span id="cd-minutes" class="block font-serif-royal text-xl sm:text-2xl font-bold text-[#2e73a8] leading-none">
+                  00
+                </span>
+                <span class="block font-ui text-[0.6rem] sm:text-[0.65rem] uppercase tracking-wider text-[#4e95ca] mt-1">
+                  Min
+                </span>
+              </div>
+              <div class="bg-white/80 backdrop-blur-xs border border-[#d4a644]/60 rounded-xl py-2.5 px-1 shadow-sm">
+                <span id="cd-seconds" class="block font-serif-royal text-xl sm:text-2xl font-bold text-[#2e73a8] leading-none">
+                  00
+                </span>
+                <span class="block font-ui text-[0.6rem] sm:text-[0.65rem] uppercase tracking-wider text-[#4e95ca] mt-1">
+                  Seg
+                </span>
+              </div>
+            </div>
+            <p id="countdown-finished" class="hidden font-serif-royal text-sm font-semibold text-[#2e73a8] bg-white/80 border border-[#d4a644]/60 rounded-xl py-3 px-4 mt-2">
+              Chegou o grande dia! Vamos celebrar! ✨👑
+            </p>
+          </section>
+
+          <!-- ===================================================== -->
+          <!-- BOTÕES INTERATIVOS DO CONVITE                         -->
+          <!-- ===================================================== -->
+          <section class="w-full max-w-md mt-4 mb-3 px-1" aria-label="Opções interativas do convite">
+            <p class="font-ui text-[0.68rem] sm:text-xs uppercase tracking-[0.18em] text-[#4e95ca] font-medium mb-4">
+              Toque nos ícones abaixo para interagir
+            </p>
+
+            <div class="grid grid-cols-2 sm:grid-cols-4 gap-y-4 gap-x-2 sm:gap-3 items-start">
+              <!-- Botão 1: Confirmação de Presença -->
+              <button
+                type="button"
+                id="btn-rsvp"
+                class="invite-action-btn flex flex-col items-center group focus:outline-none p-1"
+                aria-label="Abrir confirmação de presença pelo WhatsApp"
+              >
+                <span class="gold-circle-btn w-14 h-14 sm:w-[3.75rem] sm:h-[3.75rem] rounded-full flex items-center justify-center">
+                  <!-- Ícone Check / WhatsApp -->
+                  <svg class="w-7 h-7 text-[#fff9e6]" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z" />
+                    <path d="M9.5 12.2l1.8 1.8 3.6-4" />
+                  </svg>
+                </span>
+                <span class="font-serif-royal text-[0.64rem] sm:text-[0.68rem] font-semibold tracking-wider text-[#2e73a8] mt-2 leading-tight">
+                  CONFIRMAÇÃO<br />DE PRESENÇA
+                </span>
+              </button>
+
+              <!-- Botão 2: Localização (Google Maps) -->
+              <a
+                href="https://maps.app.goo.gl/SRJURQVpeN4r7f4o7"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="invite-action-btn flex flex-col items-center group focus:outline-none p-1"
+                aria-label="Abrir localização no Google Maps"
+              >
+                <span class="gold-circle-btn w-14 h-14 sm:w-[3.75rem] sm:h-[3.75rem] rounded-full flex items-center justify-center">
+                  <!-- Ícone Pin de Localização -->
+                  <svg class="w-7 h-7 text-[#fff9e6]" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z" />
+                    <circle cx="12" cy="10" r="3" />
+                  </svg>
+                </span>
+                <span class="font-serif-royal text-[0.64rem] sm:text-[0.68rem] font-semibold tracking-wider text-[#2e73a8] mt-2 leading-tight">
+                  LOCALIZAÇÃO
+                </span>
+              </a>
+
+              <!-- Botão 3: Lista de Presentes (Pix) -->
+              <button
+                type="button"
+                id="btn-gifts"
+                class="invite-action-btn flex flex-col items-center group focus:outline-none p-1"
+                aria-label="Abrir lista de presentes e opção de Pix"
+              >
+                <span class="gold-circle-btn w-14 h-14 sm:w-[3.75rem] sm:h-[3.75rem] rounded-full flex items-center justify-center">
+                  <!-- Ícone Presente -->
+                  <svg class="w-7 h-7 text-[#fff9e6]" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <rect x="3" y="8" width="18" height="4" rx="1" />
+                    <path d="M12 8v13" />
+                    <path d="M19 12v7a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2v-7" />
+                    <path d="M7.5 8a2.5 2.5 0 0 1 0-5A4.8 8 0 0 1 12 8a4.8 8 0 0 1 4.5-5 2.5 2.5 0 0 1 0 5" />
+                  </svg>
+                </span>
+                <span class="font-serif-royal text-[0.64rem] sm:text-[0.68rem] font-semibold tracking-wider text-[#2e73a8] mt-2 leading-tight">
+                  LISTA DE<br />PRESENTES
+                </span>
+              </button>
+
+              <!-- Botão 4: Regras da Festa -->
+              <button
+                type="button"
+                id="btn-rules"
+                class="invite-action-btn flex flex-col items-center group focus:outline-none p-1"
+                aria-label="Abrir regras da festa"
+              >
+                <span class="gold-circle-btn w-14 h-14 sm:w-[3.75rem] sm:h-[3.75rem] rounded-full flex items-center justify-center">
+                  <!-- Ícone Lista / Regras -->
+                  <svg class="w-7 h-7 text-[#fff9e6]" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M9 5H7a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V7a2 2 0 0 0-2-2h-2" />
+                    <rect x="9" y="3" width="6" height="4" rx="1" />
+                    <path d="M9 12h6" />
+                    <path d="M9 16h6" />
+                  </svg>
+                </span>
+                <span class="font-serif-royal text-[0.64rem] sm:text-[0.68rem] font-semibold tracking-wider text-[#2e73a8] mt-2 leading-tight">
+                  REGRAS<br />DA FESTA
+                </span>
+              </button>
+            </div>
+          </section>
+
+          <!-- Ornamento Coração Dourado -->
+          <svg class="w-36 h-6 mt-2 mb-1" viewBox="0 0 160 28" aria-hidden="true">
+            <g fill="none" stroke="url(#gold-metallic)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M22,18 C36,24 52,14 66,18" />
+              <path d="M138,18 C124,24 108,14 94,18" />
+              <path d="M80,9 C76,3 67,5 67,12 C67,18 75,23 80,26 C85,23 93,18 93,12 C93,5 84,3 80,9 Z" />
+            </g>
+          </svg>
+
+          <!-- Mensagem Final -->
+          <p class="font-serif-royal text-xs sm:text-sm font-semibold tracking-[0.12em] text-[#2e73a8]">
+            SUA PRESENÇA TORNA ESTE DIA
+          </p>
+          <p class="font-script-navy text-[2.1rem] sm:text-[2.45rem] text-[#2e73a8] leading-tight -mt-1">
+            ainda mais especial!
+          </p>
+
+          <!-- Ornamento Inferior -->
+          <svg class="w-36 h-6 mt-1" viewBox="0 0 160 28" aria-hidden="true">
+            <g fill="none" stroke="url(#gold-metallic)" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M16,14 C34,6 48,22 68,14" />
+              <path d="M144,14 C126,6 112,22 92,14" />
+              <path d="M80,10 C77,6 71,7 71,12 C71,16 76,20 80,22 C84,20 89,16 89,12 C89,7 83,6 80,10 Z" />
+            </g>
+          </svg>
+        </div>
+      </div>
+    </div>
+  </div>
+  </main>
+
+  <!-- ========================================================= -->
+  <!-- MODAL 1: LISTA DE PRESENTES / PIX                         -->
+  <!-- ========================================================= -->
+  <div
+    id="modal-gifts"
+    class="modal-backdrop fixed inset-0 z-50 hidden items-center justify-center p-4"
+    role="dialog"
+    aria-modal="true"
+    aria-labelledby="modal-gifts-title"
+  >
+    <div class="modal-card bg-[#f8fcff] w-full max-w-md rounded-2xl border-2 border-[#d4a644] shadow-2xl overflow-hidden relative">
+      <!-- Topo decorativo azul-claro -->
+      <div class="bg-gradient-to-r from-[#4b94cc] via-[#70b4e5] to-[#4b94cc] px-6 py-5 text-center relative">
+        <button
+          type="button"
+          class="close-modal absolute top-3.5 right-3.5 w-9 h-9 rounded-full bg-white/20 hover:bg-white/30 text-white flex items-center justify-center transition"
+          aria-label="Fechar janela"
+        >
+          ✕
+        </button>
+        <p class="font-serif-royal text-xs tracking-[0.22em] text-[#fff6d6] uppercase">
+          15 Anos da Gabriela
+        </p>
+        <h3 id="modal-gifts-title" class="font-serif-royal text-xl font-semibold text-white mt-1 tracking-wide">
+          Lista de Presentes
+        </h3>
+      </div>
+
+      <!-- Conteúdo do Modal -->
+      <div class="p-6 text-center">
+        <p class="font-serif-elegant text-base sm:text-lg text-[#2e73a8] leading-relaxed">
+          Sua presença é o meu maior presente! Mas, se desejar me presentear com um mimo especial para realizar meus sonhos, você pode enviar através do Pix:
+        </p>
+
+        <!-- Cartão da Chave Pix -->
+        <div class="mt-5 p-4 rounded-xl bg-white border border-[#d4a644]/50 shadow-sm">
+          <div class="flex items-center justify-center gap-2 text-[#2e73a8] mb-2">
+            <!-- Ícone Pix -->
+            <svg class="w-5 h-5 text-[#c89b3c]" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+              <path d="M12 2L7.5 6.5L12 11L16.5 6.5L12 2ZM6.5 7.5L2 12L6.5 16.5L11 12L6.5 7.5ZM17.5 7.5L13 12L17.5 16.5L22 12L17.5 7.5ZM12 13L7.5 17.5L12 22L16.5 17.5L12 13Z" />
+            </svg>
+            <span class="font-ui text-xs font-semibold uppercase tracking-widest text-[#4e95ca]">
+              Chave Pix (E-mail)
+            </span>
+          </div>
+
+          <p
+            id="pix-key-text"
+            class="font-ui text-sm sm:text-base font-semibold text-[#2e73a8] break-all bg-[#eef7fe] py-2.5 px-3 rounded-lg border border-[#c7e2f7] select-all"
+          >
+            gabi15anospresentes@gmail.com
+          </p>
+
+          <button
+            type="button"
+            id="btn-copy-pix"
+            class="mt-3.5 w-full py-3 px-4 rounded-xl bg-gradient-to-r from-[#4b94cc] to-[#6eb2e3] hover:from-[#3d85be] hover:to-[#5ca3d6] text-white font-ui text-xs sm:text-sm font-semibold uppercase tracking-wider shadow-md border border-[#d4a644]/60 transition active:scale-[0.98] flex items-center justify-center gap-2"
+          >
+            <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <rect x="9" y="9" width="13" height="13" rx="2" ry="2" />
+              <path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1" />
+            </svg>
+            <span>Copiar Chave Pix</span>
+          </button>
+        </div>
+
+        <p class="font-ui text-[0.72rem] text-[#4e95ca] mt-4">
+          Qualquer valor será recebido com muito carinho! 🩵✨
+        </p>
+      </div>
+    </div>
+  </div>
+
+  <!-- ========================================================= -->
+  <!-- MODAL 2: CONFIRMAÇÃO DE PRESENÇA (WHATSAPP)               -->
+  <!-- ========================================================= -->
+  <div
+    id="modal-rsvp"
+    class="modal-backdrop fixed inset-0 z-50 hidden items-center justify-center p-4"
+    role="dialog"
+    aria-modal="true"
+    aria-labelledby="modal-rsvp-title"
+  >
+    <div class="modal-card bg-[#f8fcff] w-full max-w-md rounded-2xl border-2 border-[#d4a644] shadow-2xl overflow-hidden relative">
+      <!-- Topo decorativo azul-claro -->
+      <div class="bg-gradient-to-r from-[#4b94cc] via-[#70b4e5] to-[#4b94cc] px-6 py-5 text-center relative">
+        <button
+          type="button"
+          class="close-modal absolute top-3.5 right-3.5 w-9 h-9 rounded-full bg-white/20 hover:bg-white/30 text-white flex items-center justify-center transition"
+          aria-label="Fechar janela"
+        >
+          ✕
+        </button>
+        <p class="font-serif-royal text-xs tracking-[0.22em] text-[#fff6d6] uppercase">
+          30 de Janeiro de 2027 • 19h30
+        </p>
+        <h3 id="modal-rsvp-title" class="font-serif-royal text-xl font-semibold text-white mt-1 tracking-wide">
+          Confirmação de Presença
+        </h3>
+      </div>
+
+      <!-- Formulário para WhatsApp -->
+      <form id="rsvp-form" novalidate class="p-6 max-h-[78vh] overflow-y-auto text-left space-y-4">
+        <p class="font-serif-elegant text-base text-[#2e73a8] text-center leading-snug">
+          Informe quantas pessoas virão e o nome de cada uma (adultos e crianças). Depois é só enviar pelo WhatsApp:
+        </p>
+
+        <div class="grid grid-cols-2 gap-3">
+          <div>
+            <label for="guest-adults" class="block font-ui text-xs font-semibold uppercase tracking-wider text-[#2e73a8] mb-1.5">
+              Adultos *
+            </label>
+            <select
+              id="guest-adults"
+              class="w-full px-3 py-2.5 rounded-xl border border-[#b7daf4] bg-white font-ui text-sm text-[#2e73a8] focus:outline-none focus:ring-2 focus:ring-[#c89b3c]"
+            >
+              <option value="1">1 adulto</option>
+              <option value="2">2 adultos</option>
+              <option value="3">3 adultos</option>
+              <option value="4">4 adultos</option>
+              <option value="5">5 adultos</option>
+              <option value="6">6 adultos</option>
+              <option value="7">7 adultos</option>
+              <option value="8">8 adultos</option>
+              <option value="9">9 adultos</option>
+              <option value="10">10 adultos</option>
+            </select>
+          </div>
+
+          <div>
+            <label for="guest-children" class="block font-ui text-xs font-semibold uppercase tracking-wider text-[#2e73a8] mb-1.5">
+              Crianças
+            </label>
+            <select
+              id="guest-children"
+              class="w-full px-3 py-2.5 rounded-xl border border-[#b7daf4] bg-white font-ui text-sm text-[#2e73a8] focus:outline-none focus:ring-2 focus:ring-[#c89b3c]"
+            >
+              <option value="0">Nenhuma (0)</option>
+              <option value="1">1 criança</option>
+              <option value="2">2 crianças</option>
+              <option value="3">3 crianças</option>
+              <option value="4">4 crianças</option>
+              <option value="5">5 crianças</option>
+              <option value="6">6 crianças</option>
+            </select>
+          </div>
+        </div>
+
+        <div id="names-adults" class="space-y-2.5"></div>
+        <div id="names-children" class="space-y-2.5"></div>
+
+        <p id="rsvp-error" class="hidden font-ui text-xs text-red-600 font-medium text-center"></p>
+
+        <button
+          type="submit"
+          class="w-full py-3.5 px-4 rounded-xl bg-gradient-to-r from-[#4b94cc] to-[#6eb2e3] hover:from-[#3d85be] hover:to-[#5ca3d6] text-white font-ui text-xs sm:text-sm font-semibold uppercase tracking-wider shadow-md border border-[#d4a644]/60 transition active:scale-[0.98] flex items-center justify-center gap-2"
+        >
+          <span>Confirmar pelo WhatsApp</span>
+        </button>
+
+        <p class="font-ui text-[0.7rem] text-center text-[#4e95ca]">
+          WhatsApp: (48) 99143-2602
+        </p>
+      </form>
+    </div>
+  </div>
+
+  <!-- ========================================================= -->
+  <!-- MODAL 3: REGRAS DA FESTA (EXCLUSIVO)                      -->
+  <!-- ========================================================= -->
+  <div
+    id="modal-rules"
+    class="modal-backdrop fixed inset-0 z-50 hidden items-center justify-center p-4"
+    role="dialog"
+    aria-modal="true"
+    aria-labelledby="modal-rules-title"
+  >
+    <div class="modal-card bg-[#f8fcff] w-full max-w-md rounded-2xl border-2 border-[#d4a644] shadow-2xl overflow-hidden relative">
+      <!-- Topo decorativo azul-claro -->
+      <div class="bg-gradient-to-r from-[#4b94cc] via-[#70b4e5] to-[#4b94cc] px-6 py-5 text-center relative">
+        <button
+          type="button"
+          class="close-modal absolute top-3.5 right-3.5 w-9 h-9 rounded-full bg-white/20 hover:bg-white/30 text-white flex items-center justify-center transition"
+          aria-label="Fechar janela"
+        >
+          ✕
+        </button>
+        <p class="font-serif-royal text-xs tracking-[0.22em] text-[#fff6d6] uppercase">
+          15 Anos da Gabriela
+        </p>
+        <h3 id="modal-rules-title" class="font-serif-royal text-xl font-semibold text-white mt-1 tracking-wide">
+          Regras da Festa
+        </h3>
+      </div>
+
+      <!-- Lista de Regras -->
+      <div class="p-6 text-left">
+        <ul class="space-y-3.5">
+          <li class="flex items-start gap-3 p-3 rounded-xl bg-white border border-[#d4a644]/40 shadow-xs">
+            <span class="flex-shrink-0 w-7 h-7 rounded-full bg-[#539bd1] text-white font-serif-royal text-xs font-bold flex items-center justify-center border border-[#d4a644]">
+              1
+            </span>
+            <p class="font-ui text-xs sm:text-sm text-[#2e73a8] leading-relaxed pt-0.5">
+              <strong class="font-semibold">Traje social / Esporte fino;</strong>
+            </p>
+          </li>
+
+          <li class="flex items-start gap-3 p-3 rounded-xl bg-white border border-[#d4a644]/40 shadow-xs">
+            <span class="flex-shrink-0 w-7 h-7 rounded-full bg-[#539bd1] text-white font-serif-royal text-xs font-bold flex items-center justify-center border border-[#d4a644]">
+              2
+            </span>
+            <p class="font-ui text-xs sm:text-sm text-[#2e73a8] leading-relaxed pt-0.5">
+              <strong class="font-semibold">Fotos e Vídeos:</strong> Registre e compartilhe usando a <strong class="text-[#4e95ca]">#Gabriela15Anos</strong>;
+            </p>
+          </li>
+
+          <li class="flex items-start gap-3 p-3 rounded-xl bg-white border border-[#d4a644]/40 shadow-xs">
+            <span class="flex-shrink-0 w-7 h-7 rounded-full bg-[#539bd1] text-white font-serif-royal text-xs font-bold flex items-center justify-center border border-[#d4a644]">
+              3
+            </span>
+            <p class="font-ui text-xs sm:text-sm text-[#2e73a8] leading-relaxed pt-0.5">
+              <strong class="font-semibold">Tenha o conforto em mente:</strong> O importante é se divertir, leve um chinelo para aguentar até o final da festa!;
+            </p>
+          </li>
+
+          <li class="flex items-start gap-3 p-3 rounded-xl bg-white border border-[#d4a644]/40 shadow-xs">
+            <span class="flex-shrink-0 w-7 h-7 rounded-full bg-[#539bd1] text-white font-serif-royal text-xs font-bold flex items-center justify-center border border-[#d4a644]">
+              4
+            </span>
+            <p class="font-ui text-xs sm:text-sm text-[#2e73a8] leading-relaxed pt-0.5">
+              <strong class="font-semibold">Confirme sua presença</strong> para garantirmos seu lugar.
+            </p>
+          </li>
+        </ul>
+
+        <button
+          type="button"
+          class="close-modal mt-5 w-full py-3 px-4 rounded-xl bg-gradient-to-r from-[#4b94cc] to-[#6eb2e3] hover:from-[#3d85be] hover:to-[#5ca3d6] text-white font-ui text-xs sm:text-sm font-semibold uppercase tracking-wider shadow-md border border-[#d4a644]/60 transition active:scale-[0.98]"
+        >
+          Entendido ✨
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- ========================================================= -->
+  <!-- TOAST DE NOTIFICAÇÃO (SEM USO DE ALERT)                   -->
+  <!-- ========================================================= -->
+  <div
+    id="toast"
+    class="fixed bottom-5 left-1/2 -translate-x-1/2 z-[60] pointer-events-none opacity-0 transition-all duration-300 translate-y-3"
+    role="status"
+    aria-live="polite"
+  >
+    <div class="bg-[#4b94cc] text-white border border-[#d4a644] px-5 py-3 rounded-full shadow-xl font-ui text-xs sm:text-sm font-medium flex items-center gap-2 whitespace-nowrap">
+      <span>✨</span>
+      <span id="toast-message">Chave Pix copiada com sucesso!</span>
+    </div>
+  </div>
+
+  <!-- ========================================================= -->
+  <!-- SCRIPTS DE INTERATIVIDADE                                 -->
+  <!-- ========================================================= -->
+  <script>
+    (function () {
+      'use strict';
+
+      // Constantes do convite
+      const PIX_KEY = 'gabi15anospresentes@gmail.com';
+      const WHATSAPP_NUMBER = '5548991432602';
+      // Data do evento: 30 de Janeiro de 2027 às 19h30 (Horário de Brasília -03:00)
+      const EVENT_DATE = new Date('2027-01-30T19:30:00-03:00').getTime();
+
+      // Elementos do DOM
+      const btnGifts = document.getElementById('btn-gifts');
+      const btnRsvp = document.getElementById('btn-rsvp');
+      const btnRules = document.getElementById('btn-rules');
+      const modalGifts = document.getElementById('modal-gifts');
+      const modalRsvp = document.getElementById('modal-rsvp');
+      const modalRules = document.getElementById('modal-rules');
+      const btnCopyPix = document.getElementById('btn-copy-pix');
+      const rsvpForm = document.getElementById('rsvp-form');
+      const namesAdults = document.getElementById('names-adults');
+      const namesChildren = document.getElementById('names-children');
+      const guestAdultsSelect = document.getElementById('guest-adults');
+      const guestChildrenSelect = document.getElementById('guest-children');
+      const rsvpError = document.getElementById('rsvp-error');
+      const toast = document.getElementById('toast');
+      const toastMessage = document.getElementById('toast-message');
+      const closeButtons = document.querySelectorAll('.close-modal');
+
+      // Elementos do Cronômetro
+      const cdDays = document.getElementById('cd-days');
+      const cdHours = document.getElementById('cd-hours');
+      const cdMinutes = document.getElementById('cd-minutes');
+      const cdSeconds = document.getElementById('cd-seconds');
+      const countdownGrid = document.getElementById('countdown-grid');
+      const countdownFinished = document.getElementById('countdown-finished');
+
+      let toastTimer = null;
+
+      /**
+       * Atualiza a contagem regressiva até o dia da festa
+       */
+      function updateCountdown() {
+        try {
+          const now = Date.now();
+          const diff = EVENT_DATE - now;
+
+          if (diff <= 0) {
+            countdownGrid.classList.add('hidden');
+            countdownFinished.classList.remove('hidden');
+            return;
+          }
+
+          const days = Math.floor(diff / (1000 * 60 * 60 * 24));
+          const hours = Math.floor((diff % (1000 * 60 * 60 * 24)) / (1000 * 60 * 60));
+          const minutes = Math.floor((diff % (1000 * 60 * 60)) / (1000 * 60));
+          const seconds = Math.floor((diff % (1000 * 60)) / 1000);
+
+          cdDays.textContent = String(days).padStart(2, '0');
+          cdHours.textContent = String(hours).padStart(2, '0');
+          cdMinutes.textContent = String(minutes).padStart(2, '0');
+          cdSeconds.textContent = String(seconds).padStart(2, '0');
+        } catch (err) {
+          console.error('Erro ao atualizar cronômetro:', err);
+        }
+      }
+
+      // Inicia o cronômetro imediatamente e atualiza a cada segundo
+      updateCountdown();
+      setInterval(updateCountdown, 1000);
+
+      /**
+       * Exibe uma notificação flutuante elegante (substitui alert)
+       * @param {string} message
+       */
+      function showToast(message) {
+        try {
+          toastMessage.textContent = message;
+          toast.classList.remove('opacity-0', 'translate-y-3');
+          toast.classList.add('opacity-100', 'translate-y-0');
+
+          if (toastTimer) {
+            clearTimeout(toastTimer);
+          }
+
+          toastTimer = setTimeout(() => {
+            toast.classList.remove('opacity-100', 'translate-y-0');
+            toast.classList.add('opacity-0', 'translate-y-3');
+          }, 3000);
+        } catch (err) {
+          console.error('Erro ao exibir notificação:', err);
+        }
+      }
+
+      /**
+       * Abre um modal específico
+       * @param {HTMLElement} modal
+       */
+      function openModal(modal) {
+        if (!modal) return;
+        modal.classList.remove('hidden');
+        modal.classList.add('flex');
+        document.body.style.overflow = 'hidden';
+      }
+
+      /**
+       * Fecha todos os modais abertos
+       */
+      function closeAllModals() {
+        [modalGifts, modalRsvp, modalRules].forEach((modal) => {
+          if (modal) {
+            modal.classList.add('hidden');
+            modal.classList.remove('flex');
+          }
+        });
+        document.body.style.overflow = '';
+      }
+
+      /**
+       * Copia a chave Pix para a área de transferência utilizando execCommand
+       * (garante compatibilidade em ambientes iframe)
+       */
+      function copyPixKey() {
+        try {
+          const tempInput = document.createElement('textarea');
+          tempInput.value = PIX_KEY;
+          tempInput.setAttribute('readonly', '');
+          tempInput.style.position = 'fixed';
+          tempInput.style.left = '-9999px';
+          tempInput.style.top = '0';
+          document.body.appendChild(tempInput);
+
+          tempInput.select();
+          tempInput.setSelectionRange(0, tempInput.value.length);
+
+          const copied = document.execCommand('copy');
+          document.body.removeChild(tempInput);
+
+          if (copied) {
+            showToast('Chave Pix copiada com sucesso!');
+          } else {
+            showToast('Selecione e copie o e-mail exibido acima.');
+          }
+        } catch (err) {
+          console.error('Erro ao copiar chave Pix:', err);
+          showToast('Não foi possível copiar automaticamente. Copie o e-mail acima.');
+        }
+      }
+
+      // Eventos de abertura dos modais
+      btnGifts.addEventListener('click', () => openModal(modalGifts));
+      btnRsvp.addEventListener('click', () => {
+        rsvpError.classList.add('hidden');
+        openModal(modalRsvp);
+      });
+      btnRules.addEventListener('click', () => openModal(modalRules));
+
+      // Eventos de fechamento dos modais
+      closeButtons.forEach((btn) => {
+        btn.addEventListener('click', closeAllModals);
+      });
+
+      [modalGifts, modalRsvp, modalRules].forEach((modal) => {
+        modal.addEventListener('click', (event) => {
+          if (event.target === modal) {
+            closeAllModals();
+          }
+        });
+      });
+
+      document.addEventListener('keydown', (event) => {
+        if (event.key === 'Escape') {
+          closeAllModals();
+        }
+      });
+
+      // Evento de cópia da chave Pix
+      btnCopyPix.addEventListener('click', copyPixKey);
+
+      /**
+       * Gera os campos de nome conforme a quantidade escolhida,
+       * preservando o que já foi digitado.
+       */
+      function buildNameFields(container, count, label, firstPlaceholder) {
+        const previous = Array.from(container.querySelectorAll('input')).map((i) => i.value);
+        container.innerHTML = '';
+        for (let i = 0; i < count; i++) {
+          const wrap = document.createElement('div');
+          const lab = document.createElement('label');
+          const input = document.createElement('input');
+          const id = `${container.id}-${i}`;
+          lab.setAttribute('for', id);
+          lab.className = 'block font-ui text-xs font-semibold uppercase tracking-wider text-[#2e73a8] mb-1.5';
+          lab.textContent = `${label} ${count > 1 ? i + 1 : ''} - nome completo *`.replace('  ', ' ');
+          input.type = 'text';
+          input.id = id;
+          input.required = true;
+          input.autocomplete = 'off';
+          input.maxLength = 80;
+          input.value = previous[i] || '';
+          input.placeholder = i === 0 && firstPlaceholder ? firstPlaceholder : 'Nome e sobrenome';
+          input.className = 'w-full px-3.5 py-2.5 rounded-xl border border-[#b7daf4] bg-white font-ui text-sm text-[#2e73a8] focus:outline-none focus:ring-2 focus:ring-[#c89b3c]';
+          wrap.appendChild(lab);
+          wrap.appendChild(input);
+          container.appendChild(wrap);
+        }
+      }
+
+      function refreshNameFields() {
+        const adults = parseInt(guestAdultsSelect.value, 10) || 1;
+        const children = parseInt(guestChildrenSelect.value, 10) || 0;
+        buildNameFields(namesAdults, adults, 'Adulto', 'Ex.: Maria Silva (quem confirma)');
+        buildNameFields(namesChildren, children, 'Criança', '');
+      }
+
+      guestAdultsSelect.addEventListener('change', refreshNameFields);
+      guestChildrenSelect.addEventListener('change', refreshNameFields);
+      refreshNameFields();
+
+      // Envio da confirmação via WhatsApp (exige o nome de todos)
+      rsvpForm.addEventListener('submit', (event) => {
+        event.preventDefault();
+        try {
+          const adultInputs = Array.from(namesAdults.querySelectorAll('input'));
+          const childInputs = Array.from(namesChildren.querySelectorAll('input'));
+          const empty = [...adultInputs, ...childInputs].find((i) => !i.value.trim());
+
+          if (empty) {
+            rsvpError.textContent = 'Informe o nome de todos os participantes (adultos e crianças).';
+            rsvpError.classList.remove('hidden');
+            empty.focus();
+            return;
+          }
+          rsvpError.classList.add('hidden');
+
+          const clean = (i) => i.value.trim().replace(/\s+/g, ' ');
+          const adultNames = adultInputs.map(clean);
+          const childNames = childInputs.map(clean);
+          const total = adultNames.length + childNames.length;
+
+          const lines = [
+            'Olá! Gostaria de confirmar presença nos 15 anos da Gabriela (30/01/2027 às 19h30). ✨👑',
+            '',
+            `Total de pessoas: ${total}`,
+            '',
+            `Adultos (${adultNames.length}):`,
+            ...adultNames.map((n, i) => `${i + 1}. ${n}`)
+          ];
+          if (childNames.length) {
+            lines.push('', `Crianças (${childNames.length}):`, ...childNames.map((n, i) => `${i + 1}. ${n}`));
+          } else {
+            lines.push('', 'Crianças: nenhuma');
+          }
+
+          const url = `https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(lines.join('\n'))}`;
+          // Em celulares, abrir na mesma aba evita bloqueio de pop-up
+          const opened = window.open(url, '_blank', 'noopener,noreferrer');
+          if (!opened) window.location.href = url;
+
+          closeAllModals();
+          showToast('Abrindo o WhatsApp...');
+        } catch (err) {
+          console.error('Erro ao abrir WhatsApp:', err);
+          showToast('Erro ao abrir o WhatsApp. Tente novamente.');
+        }
+      });
+    })();
+  </script>
+</body>
