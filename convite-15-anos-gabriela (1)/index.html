@@ -991,7 +991,7 @@
               1
             </span>
             <p class="font-ui text-xs sm:text-sm text-[#2e73a8] leading-relaxed pt-0.5">
-              <strong class="font-semibold">Traje social / Esporte fino;</strong>
+              <strong class="font-semibold">Fotos e Vídeos:</strong> Registre e compartilhe usando a <strong class="text-[#4e95ca]">#Gabriela15Anos</strong>;
             </p>
           </li>
 
@@ -1000,7 +1000,7 @@
               2
             </span>
             <p class="font-ui text-xs sm:text-sm text-[#2e73a8] leading-relaxed pt-0.5">
-              <strong class="font-semibold">Fotos e Vídeos:</strong> Registre e compartilhe usando a <strong class="text-[#4e95ca]">#Gabriela15Anos</strong>;
+              <strong class="font-semibold">Tenha o conforto em mente:</strong> O importante é se divertir, leve um chinelo para aguentar até o final da festa!;
             </p>
           </li>
 
@@ -1009,16 +1009,7 @@
               3
             </span>
             <p class="font-ui text-xs sm:text-sm text-[#2e73a8] leading-relaxed pt-0.5">
-              <strong class="font-semibold">Tenha o conforto em mente:</strong> O importante é se divertir, leve um chinelo para aguentar até o final da festa!;
-            </p>
-          </li>
-
-          <li class="flex items-start gap-3 p-3 rounded-xl bg-white border border-[#d4a644]/40 shadow-xs">
-            <span class="flex-shrink-0 w-7 h-7 rounded-full bg-[#539bd1] text-white font-serif-royal text-xs font-bold flex items-center justify-center border border-[#d4a644]">
-              4
-            </span>
-            <p class="font-ui text-xs sm:text-sm text-[#2e73a8] leading-relaxed pt-0.5">
-              <strong class="font-semibold">Confirme sua presença</strong> para garantirmos seu lugar.
+              <strong class="font-semibold">Confirme sua presença até o dia 31/12</strong> para garantirmos seu lugar.
             </p>
           </li>
         </ul>
@@ -1058,6 +1049,9 @@
       // Constantes do convite
       const PIX_KEY = 'gabi15anospresentes@gmail.com';
       const WHATSAPP_NUMBER = '5548991432602';
+      // Planilha de confirmações (Google Apps Script). Cole aqui o link /exec; vazio = desativado
+      const SHEETS_URL = 'https://script.google.com/macros/s/AKfycbwDt3j76eby8x0wQ3tNgop7UwyvSk67OALYW7nkfvuAear4lTA_yA0pNezMYchdguBU/exec';
+      const SHEETS_TOKEN = 'gabriela15';
       // Data do evento: 30 de Janeiro de 2027 às 19h30 (Horário de Brasília -03:00)
       const EVENT_DATE = new Date('2027-01-30T19:30:00-03:00').getTime();
 
@@ -1302,6 +1296,19 @@
             lines.push('', `Crianças (${childNames.length}):`, ...childNames.map((n, i) => `${i + 1}. ${n}`));
           } else {
             lines.push('', 'Crianças: nenhuma');
+          }
+
+          // Registra na planilha (sem bloquear o WhatsApp caso falhe)
+          if (SHEETS_URL) {
+            try {
+              fetch(SHEETS_URL, {
+                method: 'POST',
+                mode: 'no-cors',
+                keepalive: true,
+                headers: { 'Content-Type': 'text/plain;charset=utf-8' },
+                body: JSON.stringify({ token: SHEETS_TOKEN, adults: adultNames, children: childNames })
+              }).catch(() => {});
+            } catch (e) { console.warn('Planilha indisponível:', e); }
           }
 
           const url = `https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(lines.join('\n'))}`;
